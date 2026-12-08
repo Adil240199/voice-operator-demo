@@ -384,3 +384,47 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* ============================================================================
+   TECH PACKAGING — "near-future operator console" layer (see project-flow
+   DESIGN.md → Packaging). Additive, built from this demo's own tokens so it
+   themes and prints consistently. Precise, lightly robotic, restraint kept.
+   ============================================================================ */
+:root {
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  --tech-grid: oklch(70% 0.02 50 / 0.1);
+  --tech-tick: oklch(43% 0.13 28 / 0.55);
+  --tech-glow: oklch(55% 0.15 28 / 0.33);
+}
+/* Fine technical grid behind the working area */
+.app-frame {
+  background-image:
+    repeating-linear-gradient(to right, var(--tech-grid) 0 1px, transparent 1px 34px),
+    repeating-linear-gradient(to bottom, var(--tech-grid) 0 1px, transparent 1px 34px);
+  -webkit-mask-image: radial-gradient(135% 85% at 70% 0%, #000 44%, transparent 100%);
+          mask-image: radial-gradient(135% 85% at 70% 0%, #000 44%, transparent 100%);
+}
+/* Machine labels: mono, with a leading accent tick */
+.eyebrow, .nav-caption { font-family: var(--font-mono); letter-spacing: 0.13em; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; }
+.eyebrow::before { content: ""; width: 13px; height: 1px; background: var(--tech-tick); box-shadow: 4px 0 0 var(--tech-tick); }
+.line-panel .eyebrow::before { background: oklch(76% 0.05 45); box-shadow: 4px 0 0 oklch(76% 0.05 45); }
+/* Micro status readouts in mono */
+.demo-indicator, .line-demo-badge, .number-state, .plan-note-status, .route-symbol { font-family: var(--font-mono); }
+/* Status chips: squared with a status edge instead of a soft pill */
+.call-status { border-radius: 6px; border-left: 2px solid currentColor; font-family: var(--font-mono); letter-spacing: 0.03em; }
+/* Instrument numbers */
+.nav-count, .settings-number, .chart-guides, .price-hypothesis strong { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+/* Primary action: controlled accent glow */
+.button-primary { box-shadow: 0 3px 9px oklch(38% 0.12 28 / 0.15), 0 0 0 0 var(--tech-glow); }
+.button-primary:hover { box-shadow: 0 6px 22px -6px var(--tech-glow); }
+/* Topbar instrument hairline */
+.topbar { position: relative; }
+.topbar::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: linear-gradient(90deg, transparent, var(--tech-tick) 30%, var(--tech-tick) 70%, transparent); opacity: 0.6; }
+/* Brand mark scanline */
+.brand-mark { position: relative; overflow: hidden; }
+.brand-mark::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(to bottom, transparent 0 3px, oklch(0% 0 0 / 0.14) 3px 4px); pointer-events: none; }
+/* Live line dot gets a breathing ring (off under reduced-motion via global guard) */
+.demo-indicator .status-dot { position: relative; }
+.demo-indicator .status-dot::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 1px solid var(--brick); opacity: 0; animation: tech-ring 2.4s ease-out infinite; }
+@keyframes tech-ring { 0% { opacity: 0.55; transform: scale(0.6); } 70% { opacity: 0; transform: scale(1.8); } 100% { opacity: 0; transform: scale(1.8); } }
