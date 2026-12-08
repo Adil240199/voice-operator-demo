@@ -396,8 +396,11 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
   --tech-tick: oklch(43% 0.13 28 / 0.55);
   --tech-glow: oklch(55% 0.15 28 / 0.33);
 }
-/* Fine technical grid behind the working area */
-.app-frame {
+/* Fine technical grid behind the working area — on a pseudo BEHIND the content,
+   never on .app-frame itself (a mask on a content box fades the whole UI). */
+.app-frame { position: relative; isolation: isolate; }
+.app-frame::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background-image:
     repeating-linear-gradient(to right, var(--tech-grid) 0 1px, transparent 1px 34px),
     repeating-linear-gradient(to bottom, var(--tech-grid) 0 1px, transparent 1px 34px);
