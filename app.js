@@ -238,14 +238,46 @@ const REVEAL_UNITS = [
   ":scope > .settings-grid > *",
 ].join(", ");
 
+// Wrap each word of an element in a mask (.rw) + inner (.rw-i) so words can rise
+// from behind their own clip — kinetic type. Done once per element.
+function splitWords(el) {
+  const tokens = el.textContent.split(/(\s+)/);
+  el.textContent = "";
+  el.classList.add("rw-wrap");
+  let wi = 0;
+  tokens.forEach((tok) => {
+    if (tok === "") return;
+    if (/^\s+$/.test(tok)) {
+      el.appendChild(document.createTextNode(tok));
+      return;
+    }
+    const mask = document.createElement("span");
+    mask.className = "rw";
+    const inner = document.createElement("span");
+    inner.className = "rw-i";
+    inner.textContent = tok;
+    inner.style.setProperty("--rw-i", String(wi++));
+    mask.appendChild(inner);
+    el.appendChild(mask);
+  });
+}
+
 function animateView(page) {
   if (!page || prefersReducedMotion.matches) return;
   page.querySelectorAll(REVEAL_UNITS).forEach((el, i) => {
-    el.classList.add("reveal-unit");
     el.style.setProperty("--reveal-i", String(i));
+    if (el.tagName === "H1") {
+      if (!el.dataset.split) {
+        splitWords(el);
+        el.dataset.split = "1";
+      }
+      el.classList.add("reveal-head");
+    } else {
+      el.classList.add("reveal-unit");
+    }
   });
   page.classList.remove("is-entering");
-  void page.offsetWidth; // restart the stagger on every open
+  void page.offsetWidth; // restart the whole sequence on every open
   page.classList.add("is-entering");
 }
 
