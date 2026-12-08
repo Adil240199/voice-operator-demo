@@ -223,12 +223,42 @@ function renderLineState() {
   }
 }
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+// The blocks that glide in, in reading order, for every view.
+const REVEAL_UNITS = [
+  ":scope > .page-heading > div > *",
+  ":scope > .page-heading > .button",
+  ":scope > .overview-grid > *",
+  ":scope > .calls-section",
+  ":scope > .filter-row",
+  ":scope > .calls-page-grid > *",
+  ":scope > .knowledge-intro",
+  ":scope > .knowledge-filters",
+  ":scope > .knowledge-list",
+  ":scope > .settings-grid > *",
+].join(", ");
+
+function animateView(page) {
+  if (!page || prefersReducedMotion.matches) return;
+  page.querySelectorAll(REVEAL_UNITS).forEach((el, i) => {
+    el.classList.add("reveal-unit");
+    el.style.setProperty("--reveal-i", String(i));
+  });
+  page.classList.remove("is-entering");
+  void page.offsetWidth; // restart the stagger on every open
+  page.classList.add("is-entering");
+}
+
 function setView(view) {
   if (!pageNames[view]) return;
   state.activeView = view;
+  let activePage = null;
   document.querySelectorAll("[data-page]").forEach((page) => {
-    page.hidden = page.dataset.page !== view;
+    const show = page.dataset.page === view;
+    page.hidden = !show;
+    if (show) activePage = page;
   });
+  animateView(activePage);
   document.querySelectorAll(".nav-item[data-view]").forEach((button) => {
     const active = button.dataset.view === view;
     button.classList.toggle("is-active", active);
@@ -730,3 +760,4 @@ document.addEventListener("keydown", (event) => {
 renderChart();
 renderCalls();
 renderLineState();
+animateView(document.querySelector('[data-page="overview"]'));

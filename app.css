@@ -431,3 +431,23 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .demo-indicator .status-dot { position: relative; }
 .demo-indicator .status-dot::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 1px solid var(--brick); opacity: 0; animation: tech-ring 2.4s ease-out infinite; }
 @keyframes tech-ring { 0% { opacity: 0.55; transform: scale(0.6); } 70% { opacity: 0; transform: scale(1.8); } 100% { opacity: 0; transform: scale(1.8); } }
+
+/* ============================================================================
+   VIEW ENTRANCE — the "reel" moment. When a tab opens (and on first load), the
+   view's blocks and headline lines glide up in sequence: rise + fade + a short
+   focus-blur, on the designer-favourite ease. JS tags each block .reveal-unit
+   and sets --reveal-i (its order); the stagger is one line of calc() here.
+   Off entirely under reduced motion.
+   ============================================================================ */
+@media (prefers-reduced-motion: no-preference) {
+  .page-view.is-entering .reveal-unit {
+    animation: reveal-rise 0.62s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--reveal-i, 0) * 62ms);
+    will-change: transform, opacity, filter;
+  }
+  @keyframes reveal-rise {
+    from { opacity: 0; transform: translateY(24px) scale(0.985); filter: blur(7px); }
+    55%  { filter: blur(0); }
+    to   { opacity: 1; transform: none; filter: blur(0); }
+  }
+}
