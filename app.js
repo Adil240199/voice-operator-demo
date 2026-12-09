@@ -105,7 +105,7 @@ const state = {
   toastTimer: null
 };
 
-const DEMO_GREETING = "Здравствуйте! Вы позвонили в пиццерию «Тесто». Что будем заказывать?";
+const DEMO_GREETING = "Здравствуйте! Call-центр «Adil» на линии. Что будем заказывать?";
 
 const pageNames = {
   overview: "Сводка",
