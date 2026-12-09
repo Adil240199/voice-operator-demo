@@ -128,11 +128,11 @@ function renderChart() {
   const max = Math.max.apply(null, weeklyCalls.map((item) => item.answered + item.missed));
   const total = weeklyCalls.reduce((sum, item) => sum + item.answered + item.missed, 0);
   chart.setAttribute("aria-label", "За неделю: " + total + " входящих звонков, из них 23 без ответа.");
-  chart.innerHTML = weeklyCalls.map((item) => {
+  chart.innerHTML = weeklyCalls.map((item, i) => {
     const answered = ((item.answered / max) * 100).toFixed(2);
     const missed = ((item.missed / max) * 100).toFixed(2);
     const dayTotal = item.answered + item.missed;
-    return '<div class="chart-column" title="' + item.day + ": " + dayTotal + " звонков, " + item.missed + ' без ответа">' +
+    return '<div class="chart-column" style="--bar-i:' + i + '" title="' + item.day + ": " + dayTotal + " звонков, " + item.missed + ' без ответа">' +
       '<div class="chart-bar-track" aria-hidden="true">' +
       '<span class="chart-bar-answered" style="height:' + answered + '%"></span>' +
       '<span class="chart-bar-missed" style="height:' + missed + '%"></span>' +
