@@ -1,39 +1,39 @@
-# Правила разработки
+# Development rules
 
-Следуй этим правилам при любом изменении кода в этом проекте.
+Follow these rules for any code change in this project.
 
-## Продукт прежде кода          
-- Сначала пойми пользователя, задачу, критерий успеха и границы MVP из `docs/`.
-- До реализации поищи зрелые библиотеки, готовые сервисы и открытые реализации. Не создавай заново то, что надёжно решено и подходит по лицензии и требованиям.
-- Для заимствованных решений проверь лицензию, поддержку, безопасность и ограничения; сохрани необходимые уведомления и укажи источник в документации проекта.
-- Если без решения владельца нельзя продолжать, добавь конкретный запрос в `docs/owner-todo` и продолжай независимую работу.
-- Ищи существующие open-source решения на этапах исследования идеи, выбора архитектуры и перед крупной новой функцией. Фиксируй источники и решение в `docs/PLAN.md`; не веди непрерывный мониторинг, не связанный с текущим планом.
+## Product before code
+- First understand the user, the task, the success test, and the MVP limits from `docs/`.
+- Before you build, look for mature libraries, ready services, and open solutions. Do not build again what is already solved well and fits the licence and the needs.
+- For borrowed solutions, check the licence, support, safety, and limits; keep the needed notices and name the source in the project docs.
+- If you cannot move on without an owner decision, add a clear request to `docs/owner-todo` and keep doing independent work.
+- Look for existing open-source solutions when you study the idea, choose the design, and before a big new feature. Write the sources and the decision in `docs/PLAN.md`; do not keep watching them when it is not tied to the current plan.
 
-## Код
-- Пиши минимальный понятный код, решающий текущую задачу. Не добавляй функции «на будущее», лишние слои, зависимости, комментарии и абстракции.
-- **Clean Architecture:** отделяй доменную логику от интерфейсов и инфраструктуры, только когда это упрощает изменения; не создавай слои ради схемы.
-- **SOLID:** применяй принципы там, где они уменьшают связанность и упрощают поддержку; не добавляй шаблонные абстракции.
-- **DRY:** устраняй реальное дублирование, но не обобщай до появления повторяющейся логики.
-- **KISS:** выбирай самое простое достаточное решение и не добавляй функции «на будущее».
-- Называй сущности по их смыслу; удаляй мёртвый код и временную отладку. Комментариями поясняй причины и ограничения, а не пересказывай код.
-- Проверяй входные данные и права на стороне, которой доверяют; не помещай секреты в код, клиент или логи.
-- Сохраняй существующий стиль и соглашения репозитория. Меняй только необходимый объём.
+## Code
+- Write the smallest clear code that solves the current task. Do not add features "for later", extra layers, extra tools, comments, or abstractions.
+- **Clean Architecture:** keep business logic apart from screens and tools, but only when it makes changes simpler; do not add layers for the sake of the pattern.
+- **SOLID:** use these rules where they reduce links between parts and make support easier; do not add template abstractions.
+- **DRY:** remove real repeated code, but do not generalise before the same logic repeats.
+- **KISS:** choose the simplest solution that is enough, and do not add features "for later".
+- Name things by what they mean; remove dead code and short-term debug code. Use comments to explain reasons and limits, not to repeat the code.
+- Check input data and rights on the side you trust; do not put secrets in code, in the client, or in logs.
+- Keep the current style and rules of the repo. Change only what is needed.
 
-## Документация
-- Пиши коротко и не повторяй одно и то же в нескольких файлах: каждому факту и решению назначай один источник истины, в остальных местах ставь ссылку.
-- Оставляй актуальные для следующего шага сведения; убирай устаревшие, пустые и неприменимые разделы.
-- В README.md храни запуск и краткое описание использования; продуктовые гипотезы, решения и задачи владельца веди в соответствующих файлах docs/.
-- Для проекта оцени бесплатный хостинг демо с учётом стека, цели публикации, коммерческих ограничений, сна и лимитов. Рекомендацию и причины фиксируй в docs/PLAN.md, шаги владельца — в docs/owner-todo.
+## Documentation
+- Write short text and do not repeat the same thing in several files: give each fact and decision one home, and link to it from other places.
+- Keep only facts that matter for the next step; remove old, empty, and unneeded parts.
+- Keep the run steps and a short use guide in README.md; keep product guesses, decisions, and owner tasks in the right files in docs/.
+- For the project, check free hosting for the demo with the stack, the publish goal, business limits, sleep, and limits in mind. Write the advice and the reasons in docs/PLAN.md, and the owner steps in docs/owner-todo.
 
-## Технологии и ИИ
-- Выбирай актуальные поддерживаемые стабильные версии по официальным источникам. «Самое новое» само по себе не преимущество.
-- Оценивай поддержку, безопасность, производительность, доступность специалистов, стоимость, совместимость и риск привязки к поставщику.
-- Предпочитай зрелые компоненты. Экспериментальную технологию используй, только если она заметно улучшает измеримую ценность и риск принят осознанно.
-- Добавляй ИИ, если он улучшает пользовательский результат или существенно сокращает подтверждённые затраты. Учитывай качество, задержку, стоимость, приватность, fallback и необходимость человеческой проверки.
+## Tech and AI
+- Choose current, supported, stable versions from official sources. "The newest" is not an advantage by itself.
+- Check support, safety, speed, available experts, cost, fit, and the risk of lock-in to one provider.
+- Prefer mature parts. Use test technology only if it clearly improves a measured value and the risk is accepted with open eyes.
+- Add AI if it improves the user result or clearly cuts proven costs. Think about quality, delay, cost, privacy, fallback, and the need for a human check.
 
-## Поддерживаемость
-- Удаляй ставшие ненужными зависимости, файлы и настройки.
-- Обновляй документацию только при изменении поведения, запуска, решения или ограничений.
-- Не оставляй блокирующую работу скрытой: запиши её в `docs/owner-todo` с контекстом, решением/доступом, нужным от владельца и последствием ожидания.
-- Повторяемый процесс, полезный в нескольких проектах или уже повторившийся, превращай в проектный навык `.cursor/skills/<имя>/SKILL.md` до следующего повтора; сначала проверь реестр и расширь подходящий существующий навык. Обнови `docs/skills.md`. Не создавай навык для одноразовой работы.
-- Не запускай субагентов по умолчанию. Используй навыки для повторяемого процесса; делегируй только действительно параллельную или независимую работу, если это ускоряет результат.
+## Support
+- Remove tools, files, and settings that are no longer needed.
+- Update the docs only when behaviour, run steps, a decision, or a limit changes.
+- Do not keep blocking work hidden: write it in `docs/owner-todo` with context, the decision/access needed, what the owner must do, and what waiting will cost.
+- Turn a repeatable process that helps several projects, or has already repeated, into a project skill `.cursor/skills/<name>/SKILL.md` before the next repeat; first check the list and grow a fitting skill. Update `docs/skills.md`. Do not make a skill for one-off work.
+- Do not start subagents by default. Use skills for repeatable work; delegate only truly parallel or independent work, if it makes the work faster.

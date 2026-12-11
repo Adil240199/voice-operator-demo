@@ -1,92 +1,92 @@
 const calls = [
   {
-    id: "c01", time: "Сегодня, 18:42", caller: "Номер скрыт · 214", reason: "Заказ доставки", duration: "2:14",
-    status: "Нужна проверка", statusType: "review", filter: "review", date: "today",
-    order: "2 пиццы · доставка", handoff: false,
+    id: "c01", time: "Today, 18:42", caller: "Hidden number · 214", reason: "Delivery order", duration: "2:14",
+    status: "Needs review", statusType: "review", filter: "review", date: "today",
+    order: "2 pizzas · delivery", handoff: false,
     transcript: [
-      ["caller", "Клиент", "Добрый вечер, вы ещё принимаете заказ?"],
-      ["agent", "Оператор", "Да, доставка сегодня до 23:00. Что хотите заказать?"],
-      ["caller", "Клиент", "Две пиццы: маргарита и грибная. Доставка на Вишнёвую, 8."],
-      ["agent", "Оператор", "Записала две пиццы и адрес Вишнёвая, 8. Всё верно?"],
-      ["caller", "Клиент", "Да, спасибо."],
-      ["agent", "Оператор", "Записала детали и передам их менеджеру для проверки."]
+      ["caller", "Customer", "Good evening, are you still taking orders?"],
+      ["agent", "Operator", "Yes, delivery is open today until 23:00. What would you like to order?"],
+      ["caller", "Customer", "Two pizzas: margarita and mushroom. Delivery to Vishnevaya Street, 8."],
+      ["agent", "Operator", "I wrote down two pizzas and the address Vishnevaya Street, 8. Is that right?"],
+      ["caller", "Customer", "Yes, thank you."],
+      ["agent", "Operator", "I wrote down the details and will send them to the manager to check."]
     ]
   },
   {
-    id: "c02", time: "Сегодня, 17:16", caller: "Номер скрыт · 903", reason: "Вопрос о доставке", duration: "1:08",
-    status: "Передан менеджеру", statusType: "handed", filter: "handed", date: "today",
-    order: "Уточнить зону доставки", handoff: true,
+    id: "c02", time: "Today, 17:16", caller: "Hidden number · 903", reason: "Delivery question", duration: "1:08",
+    status: "Sent to manager", statusType: "handed", filter: "handed", date: "today",
+    order: "Check the delivery area", handoff: true,
     transcript: [
-      ["caller", "Клиент", "Вы доставляете в Советский район?"],
-      ["agent", "Оператор", "Я не хочу назвать неверную зону. Передам адрес менеджеру, он проверит доставку."],
-      ["caller", "Клиент", "Хорошо, перезвоните, пожалуйста."]
+      ["caller", "Customer", "Do you deliver to the Sovetsky district?"],
+      ["agent", "Operator", "I do not want to give you the wrong area. I will send the address to the manager, and he will check delivery."],
+      ["caller", "Customer", "OK, please call me back."]
     ]
   },
   {
-    id: "c03", time: "Сегодня, 15:53", caller: "Номер скрыт · 671", reason: "График работы", duration: "0:42",
-    status: "Ответ получен", statusType: "handed", filter: "handed", date: "today",
-    order: "Вопрос закрыт", handoff: true,
+    id: "c03", time: "Today, 15:53", caller: "Hidden number · 671", reason: "Work hours", duration: "0:42",
+    status: "Answered", statusType: "handed", filter: "handed", date: "today",
+    order: "Question closed", handoff: true,
     transcript: [
-      ["caller", "Клиент", "Вы работаете в воскресенье?"],
-      ["agent", "Оператор", "Да, по воскресеньям принимаем заказы до 22:00."]
+      ["caller", "Customer", "Do you work on Sundays?"],
+      ["agent", "Operator", "Yes, on Sundays we take orders until 22:00."]
     ]
   },
   {
-    id: "c04", time: "Пт, 20:57", caller: "Номер скрыт · 044", reason: "Заказ, линия занята", duration: "2:31",
-    status: "Передан менеджеру", statusType: "handed", filter: "handed", date: "week",
-    order: "Пицца · напиток", handoff: true,
+    id: "c04", time: "Fri, 20:57", caller: "Hidden number · 044", reason: "Order, line was busy", duration: "2:31",
+    status: "Sent to manager", statusType: "handed", filter: "handed", date: "week",
+    order: "Pizza · drink", handoff: true,
     transcript: [
-      ["caller", "Клиент", "Можно заказать пиццу на самовывоз?"],
-      ["agent", "Оператор", "Конечно. Какую пиццу приготовить?"],
-      ["caller", "Клиент", "Маргариту. Заберу сам."]
+      ["caller", "Customer", "Can I order a pizza for pickup?"],
+      ["agent", "Operator", "Of course. Which pizza should we make?"],
+      ["caller", "Customer", "A margarita. I will pick it up myself."]
     ]
   },
   {
-    id: "c05", time: "Пт, 19:34", caller: "Номер скрыт · 562", reason: "Вопрос по оплате", duration: "0:56",
-    status: "Нужна проверка", statusType: "review", filter: "review", date: "week",
-    order: "Уточнить способ оплаты", handoff: false,
+    id: "c05", time: "Fri, 19:34", caller: "Hidden number · 562", reason: "Payment question", duration: "0:56",
+    status: "Needs review", statusType: "review", filter: "review", date: "week",
+    order: "Check the payment method", handoff: false,
     transcript: [
-      ["caller", "Клиент", "Можно оплатить картой курьеру?"],
-      ["agent", "Оператор", "Уточню способ оплаты для вашего адреса и передам вопрос менеджеру."]
+      ["caller", "Customer", "Can I pay the courier by card?"],
+      ["agent", "Operator", "I will check the payment method for your address and send the question to the manager."]
     ]
   },
   {
-    id: "c06", time: "Чт, 21:12", caller: "Номер скрыт · 138", reason: "Заказ после смены", duration: "2:07",
-    status: "Передан менеджеру", statusType: "handed", filter: "handed", date: "week",
-    order: "Ужин · доставка", handoff: true,
+    id: "c06", time: "Thu, 21:12", caller: "Hidden number · 138", reason: "Order after the shift", duration: "2:07",
+    status: "Sent to manager", statusType: "handed", filter: "handed", date: "week",
+    order: "Dinner · delivery", handoff: true,
     transcript: [
-      ["caller", "Клиент", "Успею заказать до закрытия?"],
-      ["agent", "Оператор", "Да, я запишу заказ и попрошу менеджера подтвердить детали."]
+      ["caller", "Customer", "Can I still order before closing?"],
+      ["agent", "Operator", "Yes, I will write down the order and ask the manager to confirm the details."]
     ]
   },
   {
-    id: "c07", time: "Чт, 18:29", caller: "Номер скрыт · 720", reason: "Не удалось уточнить адрес", duration: "0:37",
-    status: "Нужна проверка", statusType: "review", filter: "review", date: "week",
-    order: "Нужен обратный звонок", handoff: false,
+    id: "c07", time: "Thu, 18:29", caller: "Hidden number · 720", reason: "Could not confirm the address", duration: "0:37",
+    status: "Needs review", statusType: "review", filter: "review", date: "week",
+    order: "Needs a callback", handoff: false,
     transcript: [
-      ["caller", "Клиент", "Я на улице, адрес сейчас продиктую."],
-      ["agent", "Оператор", "Связь прерывается. Передам менеджеру просьбу перезвонить."]
+      ["caller", "Customer", "I am outside, I will tell you the address now."],
+      ["agent", "Operator", "The line is breaking up. I will ask the manager to call you back."]
     ]
   },
   {
-    id: "c08", time: "Ср, 19:05", caller: "Номер скрыт · 391", reason: "Вопрос о меню", duration: "0:51",
-    status: "Ответ получен", statusType: "handed", filter: "handed", date: "week",
-    order: "Состав пиццы", handoff: true,
+    id: "c08", time: "Wed, 19:05", caller: "Hidden number · 391", reason: "Menu question", duration: "0:51",
+    status: "Answered", statusType: "handed", filter: "handed", date: "week",
+    order: "Pizza ingredients", handoff: true,
     transcript: [
-      ["caller", "Клиент", "В грибной пицце есть лук?"],
-      ["agent", "Оператор", "Состав нужно уточнить по меню. Передам вопрос сотруднику."]
+      ["caller", "Customer", "Is there onion in the mushroom pizza?"],
+      ["agent", "Operator", "I need to check the ingredients in the menu. I will send the question to a team member."]
     ]
   }
 ];
 
 const weeklyCalls = [
-  { day: "Сб", answered: 9, missed: 3 },
-  { day: "Вс", answered: 11, missed: 2 },
-  { day: "Пн", answered: 9, missed: 4 },
-  { day: "Вт", answered: 13, missed: 2 },
-  { day: "Ср", answered: 14, missed: 3 },
-  { day: "Чт", answered: 16, missed: 4 },
-  { day: "Пт", answered: 10, missed: 5 }
+  { day: "Sat", answered: 9, missed: 3 },
+  { day: "Sun", answered: 11, missed: 2 },
+  { day: "Mon", answered: 9, missed: 4 },
+  { day: "Tue", answered: 13, missed: 2 },
+  { day: "Wed", answered: 14, missed: 3 },
+  { day: "Thu", answered: 16, missed: 4 },
+  { day: "Fri", answered: 10, missed: 5 }
 ];
 
 const state = {
@@ -105,13 +105,13 @@ const state = {
   toastTimer: null
 };
 
-const DEMO_GREETING = "Здравствуйте! Call-центр «Adil» на линии. Что будем заказывать?";
+const DEMO_GREETING = "Hello! Adil Call Center is on the line. What would you like to order?";
 
 const pageNames = {
-  overview: "Сводка",
-  calls: "Звонки",
-  answers: "Ответы оператора",
-  line: "Настройки линии"
+  overview: "Overview",
+  calls: "Calls",
+  answers: "Operator answers",
+  line: "Line settings"
 };
 
 function icon(name, small) {
@@ -127,12 +127,12 @@ function renderChart() {
   if (!chart) return;
   const max = Math.max.apply(null, weeklyCalls.map((item) => item.answered + item.missed));
   const total = weeklyCalls.reduce((sum, item) => sum + item.answered + item.missed, 0);
-  chart.setAttribute("aria-label", "За неделю: " + total + " входящих звонков, из них 23 без ответа.");
+  chart.setAttribute("aria-label", "This week: " + total + " incoming calls, 23 of them with no answer.");
   chart.innerHTML = weeklyCalls.map((item, i) => {
     const answered = ((item.answered / max) * 100).toFixed(2);
     const missed = ((item.missed / max) * 100).toFixed(2);
     const dayTotal = item.answered + item.missed;
-    return '<div class="chart-column" style="--bar-i:' + i + '" title="' + item.day + ": " + dayTotal + " звонков, " + item.missed + ' без ответа">' +
+    return '<div class="chart-column" style="--bar-i:' + i + '" title="' + item.day + ": " + dayTotal + " calls, " + item.missed + ' with no answer">' +
       '<div class="chart-bar-track" aria-hidden="true">' +
       '<span class="chart-bar-answered" style="height:' + answered + '%"></span>' +
       '<span class="chart-bar-missed" style="height:' + missed + '%"></span>' +
@@ -148,7 +148,7 @@ function statusMarkup(call) {
 function renderCallRows(target, list, isFull) {
   if (!target) return;
   if (!list.length) {
-    target.innerHTML = '<div class="call-row-empty">Для этого фильтра пока нет звонков.</div>';
+    target.innerHTML = '<div class="call-row-empty">There are no calls for this filter yet.</div>';
     return;
   }
   target.innerHTML = list.map((call) => {
@@ -168,7 +168,7 @@ function renderTranscript(turns) {
     const text = turn[2];
     const agent = speaker === "agent";
     return '<div class="transcript-turn' + (agent ? ' is-agent' : '') + '">' +
-      '<span class="speaker-mark" aria-hidden="true">' + (agent ? 'Н' : 'К') + '</span>' +
+      '<span class="speaker-mark" aria-hidden="true">' + (agent ? 'O' : 'C') + '</span>' +
       '<div class="turn-copy"><strong>' + name + '</strong><p>' + text + '</p></div></div>';
   }).join("");
 }
@@ -176,23 +176,23 @@ function renderTranscript(turns) {
 function renderDetail(target, call) {
   if (!target) return;
   if (!call) {
-    target.innerHTML = '<div class="detail-empty">' + icon("phone") + '<strong>Выберите звонок</strong><p>Здесь появится сценарий разговора и собранная оператором заявка.</p></div>';
+    target.innerHTML = '<div class="detail-empty">' + icon("phone") + '<strong>Choose a call</strong><p>Here you will see the call script and the order the operator collected.</p></div>';
     return;
   }
   let summary;
   if (call.statusType === "review") {
-    summary = '<div class="order-summary"><span class="order-check">' + icon("clock") + '</span><div><strong>Нужна проверка менеджера</strong><p>' + call.order + '</p></div></div>';
+    summary = '<div class="order-summary"><span class="order-check">' + icon("clock") + '</span><div><strong>Needs a manager check</strong><p>' + call.order + '</p></div></div>';
   } else {
-    summary = '<div class="order-summary"><span class="order-check">' + icon("check") + '</span><div><strong>' + call.order + '</strong><p>' + (call.status === "Ответ получен" ? "Вопрос закрыт в разговоре" : "Заявка передана команде") + '</p></div></div>';
+    summary = '<div class="order-summary"><span class="order-check">' + icon("check") + '</span><div><strong>' + call.order + '</strong><p>' + (call.status === "Answered" ? "Question closed in the call" : "Order sent to the team") + '</p></div></div>';
   }
   const action = call.handoff
-    ? '<button class="button button-secondary" type="button" disabled aria-disabled="true">Уже передано</button>'
-    : '<button class="button button-primary" type="button" data-action="handoff" data-call-id="' + call.id + '">Передать менеджеру ' + icon("arrow", true) + '</button>';
+    ? '<button class="button button-secondary" type="button" disabled aria-disabled="true">Already sent</button>'
+    : '<button class="button button-primary" type="button" data-action="handoff" data-call-id="' + call.id + '">Send to manager ' + icon("arrow", true) + '</button>';
   target.innerHTML = '<div class="detail-header">' +
     '<div class="detail-headline"><div class="detail-name"><h3>' + call.reason + '</h3><span>' + call.caller + '</span></div><span class="detail-time">' + call.time + '</span></div>' +
     '<div class="detail-meta">' + statusMarkup(call) + '<span class="detail-duration">' + icon("clock", true) + call.duration + '</span></div></div>' +
-    '<div class="transcript" aria-label="Текст демо-разговора">' + renderTranscript(call.transcript) + '</div>' +
-    summary + '<div class="detail-actions">' + action + '<button class="text-action" type="button" data-action="copy-summary" data-call-id="' + call.id + '">Скопировать заявку</button></div>';
+    '<div class="transcript" aria-label="Demo call text">' + renderTranscript(call.transcript) + '</div>' +
+    summary + '<div class="detail-actions">' + action + '<button class="text-action" type="button" data-action="copy-summary" data-call-id="' + call.id + '">Copy the order</button></div>';
 }
 
 function filteredCalls() {
@@ -215,11 +215,11 @@ function renderLineState() {
     dot.classList.toggle("status-dot-muted", !state.lineEnabled);
   }
   const label = document.querySelector("#line-status-label");
-  if (label) label.textContent = state.lineEnabled ? "Демо-режим включён" : "Не подключена";
+  if (label) label.textContent = state.lineEnabled ? "Demo mode is on" : "Not connected";
   const lineButton = document.querySelector('[data-action="toggle-line"]');
   if (lineButton) {
     lineButton.setAttribute("aria-pressed", String(state.lineEnabled));
-    lineButton.setAttribute("aria-label", state.lineEnabled ? "Выключить демонстрационный режим линии" : "Включить демонстрационный режим линии");
+    lineButton.setAttribute("aria-label", state.lineEnabled ? "Turn off the demo mode for the line" : "Turn on the demo mode for the line");
   }
 }
 
@@ -376,8 +376,8 @@ function finishDemoSpeech(token) {
     input.disabled = true;
     document.querySelector("#simulator-order").hidden = false;
     document.querySelector("#send-sim-lead").hidden = false;
-    setDemoStatus("Заявка собрана", "done");
-    setDemoVoiceNote("Заявка остаётся демонстрационной. Передайте её менеджеру, чтобы завершить сценарий.");
+    setDemoStatus("Order collected", "done");
+    setDemoVoiceNote("The order is still a demo. Send it to the manager to finish the script.");
     return;
   }
   state.demoAwaitingCustomer = true;
@@ -385,30 +385,30 @@ function finishDemoSpeech(token) {
   if (state.demoVoiceMode) {
     startDemoListening();
   } else {
-    setDemoStatus("Ваш ответ", "active");
-    setDemoVoiceNote("Напишите ответ. В браузере с распознаванием речи можно начать новый голосовой тест.");
+    setDemoStatus("Your reply", "active");
+    setDemoVoiceNote("Write your reply. In a browser with speech recognition, you can start a new voice test.");
   }
 }
 
 function speakDemo(message) {
-  appendDemoTurn("agent", "На линии", message);
+  appendDemoTurn("agent", "On the Line", message);
   state.demoAwaitingCustomer = false;
   document.querySelector("#simulator-reply").disabled = true;
-  setDemoStatus("Говорит оператор", "active");
+  setDemoStatus("Operator is speaking", "active");
   const token = ++state.demoSpeechToken;
   if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
-    setDemoVoiceNote("Озвучивание недоступно в этом браузере. Продолжите диалог текстом.");
+    setDemoVoiceNote("Voice output is not available in this browser. Continue the chat in text.");
     finishDemoSpeech(token);
     return;
   }
   window.speechSynthesis.cancel();
   const utterance = new window.SpeechSynthesisUtterance(message);
-  utterance.lang = "ru-RU";
+  utterance.lang = "en-US";
   utterance.rate = 0.96;
   utterance.pitch = 1.02;
   utterance.volume = 1;
-  const russianVoice = getPreferredRussianVoice();
-  if (russianVoice) utterance.voice = russianVoice;
+  const englishVoice = getPreferredEnglishVoice();
+  if (englishVoice) utterance.voice = englishVoice;
   let finished = false;
   const finish = () => {
     if (finished) return;
@@ -424,9 +424,9 @@ function speakDemo(message) {
   }
 }
 
-function getPreferredRussianVoice() {
+function getPreferredEnglishVoice() {
   const voices = window.speechSynthesis.getVoices()
-    .filter((voice) => /^ru(?:-|$)/i.test(voice.lang))
+    .filter((voice) => /^en(?:-|$)/i.test(voice.lang))
     .map((voice) => {
       const name = voice.name.toLowerCase();
       const quality = /natural|neural|premium|enhanced|online/.test(name) ? 4 : 0;
@@ -445,13 +445,13 @@ function startDemoListening() {
   const Recognition = voiceRecognitionConstructor();
   if (!state.demoActive || !state.demoVoiceMode || !Recognition) return;
   const recognition = new Recognition();
-  recognition.lang = "ru-RU";
+  recognition.lang = "en-US";
   recognition.interimResults = false;
   recognition.maxAlternatives = 1;
   state.demoRecognition = recognition;
   state.demoAwaitingCustomer = true;
-  setDemoStatus("Скажите ответ", "active");
-  setDemoVoiceNote("Микрофон ждёт одну реплику. Можно также написать ответ ниже.");
+  setDemoStatus("Say your reply", "active");
+  setDemoVoiceNote("The microphone is waiting for one reply. You can also write your reply below.");
   recognition.onresult = (event) => {
     const phrase = event.results && event.results[0] && event.results[0][0] ? event.results[0][0].transcript.trim() : "";
     if (!phrase || state.demoRecognition !== recognition) return;
@@ -465,8 +465,8 @@ function startDemoListening() {
     state.demoAwaitingCustomer = false;
     state.demoVoiceMode = false;
     document.querySelector("#simulator-reply").disabled = false;
-    setDemoStatus(event.error === "no-speech" ? "Не расслышала" : "Голос недоступен", "active");
-    setDemoVoiceNote("Не получилось распознать речь. Напишите ответ в поле ниже.");
+    setDemoStatus(event.error === "no-speech" ? "I did not hear you" : "Voice is not available", "active");
+    setDemoVoiceNote("I could not understand the speech. Write your reply in the box below.");
   };
   recognition.onend = () => {
     if (state.demoRecognition !== recognition) return;
@@ -475,8 +475,8 @@ function startDemoListening() {
     state.demoAwaitingCustomer = false;
     state.demoVoiceMode = false;
     document.querySelector("#simulator-reply").disabled = false;
-    setDemoStatus("Не расслышала", "active");
-    setDemoVoiceNote("Голосовой ввод остановился. Продолжите текстом.");
+    setDemoStatus("I did not hear you", "active");
+    setDemoVoiceNote("Voice input stopped. Continue in text.");
   };
   try {
     recognition.start();
@@ -486,13 +486,13 @@ function startDemoListening() {
     state.demoAwaitingCustomer = false;
     state.demoVoiceMode = false;
     document.querySelector("#simulator-reply").disabled = false;
-    setDemoStatus("Голос недоступен", "active");
-    setDemoVoiceNote("Браузер не запустил микрофон. Напишите ответ в поле ниже.");
+    setDemoStatus("Voice is not available", "active");
+    setDemoVoiceNote("The browser did not start the microphone. Write your reply in the box below.");
   }
 }
 
 function resetDemoPanel() {
-  document.querySelector("#simulator-transcript").innerHTML = '<p class="simulator-placeholder">Позвоните голосом или начните текстовый диалог. Оператор примет заказ и предложит передать его менеджеру.</p>';
+  document.querySelector("#simulator-transcript").innerHTML = '<p class="simulator-placeholder">Call by voice or start a text chat. The operator will take the order and offer to send it to the manager.</p>';
   document.querySelector("#simulator-reply-form").hidden = true;
   document.querySelector("#simulator-start-actions").hidden = false;
   document.querySelector("#simulator-reply").value = "";
@@ -500,8 +500,8 @@ function resetDemoPanel() {
   document.querySelector("#simulator-order").hidden = true;
   document.querySelector("#send-sim-lead").hidden = true;
   document.querySelector("#end-demo").hidden = true;
-  setDemoStatus("Ожидание", "idle");
-  setDemoVoiceNote("Можно ответить голосом после разрешения микрофона или написать сообщение здесь.");
+  setDemoStatus("Waiting", "idle");
+  setDemoVoiceNote("You can reply by voice after you allow the microphone, or write a message here.");
 }
 
 function closeDemo() {
@@ -512,7 +512,7 @@ function closeDemo() {
 
 function primeDemoVoice(Recognition) {
   const recognition = new Recognition();
-  recognition.lang = "ru-RU";
+  recognition.lang = "en-US";
   state.demoRecognition = recognition;
   let resolved = false;
   const fallback = () => {
@@ -520,7 +520,7 @@ function primeDemoVoice(Recognition) {
     resolved = true;
     if (state.demoRecognition === recognition) state.demoRecognition = null;
     state.demoVoiceMode = false;
-    setDemoVoiceNote("Не удалось включить микрофон. Можно продолжить текстом.");
+    setDemoVoiceNote("I could not turn on the microphone. You can continue in text.");
     speakDemo(DEMO_GREETING);
   };
   recognition.onstart = () => {
@@ -533,7 +533,7 @@ function primeDemoVoice(Recognition) {
     } catch (error) {
       // The permission check may already have ended.
     }
-    setDemoVoiceNote("Микрофон готов. После реплики оператора можно ответить голосом или текстом.");
+    setDemoVoiceNote("The microphone is ready. After the operator speaks, you can reply by voice or in text.");
     speakDemo(DEMO_GREETING);
   };
   recognition.onerror = fallback;
@@ -560,66 +560,66 @@ function startDemo(mode) {
   document.querySelector("#simulator-reply").value = "";
   document.querySelector("#simulator-reply").disabled = true;
   document.querySelector("#end-demo").hidden = false;
-  setDemoStatus(mode === "voice" ? "Подключаем микрофон" : "Начинаем разговор", "active");
+  setDemoStatus(mode === "voice" ? "Connecting the microphone" : "Starting the call", "active");
   if (mode === "voice") {
     const Recognition = voiceRecognitionConstructor();
     if (Recognition) {
       primeDemoVoice(Recognition);
     } else {
       state.demoVoiceMode = false;
-      setDemoVoiceNote("Этот браузер не распознаёт речь. Продолжите текстом.");
+      setDemoVoiceNote("This browser does not recognise speech. Continue in text.");
       speakDemo(DEMO_GREETING);
     }
     return;
   }
-  setDemoVoiceNote("Печатный режим. Реплики оператора будут озвучены, если браузер поддерживает синтез речи.");
+  setDemoVoiceNote("Text mode. The operator lines will be read aloud if the browser supports speech.");
   speakDemo(DEMO_GREETING);
 }
 
 function handleDemoReply(message) {
   const reply = message.trim().slice(0, 240);
   if (!state.demoActive || state.demoCompleted || !reply) return;
-  appendDemoTurn("caller", "Вы", reply);
-  const normalized = reply.toLocaleLowerCase("ru-RU");
-  const isHoursQuestion = /(работаете|открыты|во сколько|режим|график|до скольки|закрыва)/i.test(normalized);
-  const isPaymentQuestion = /(оплат|карт|налич|перевод)/i.test(normalized);
-  const isDeliveryQuestion = /(доставляете|зона достав|сколько.*достав|стоимость достав)/i.test(normalized);
+  appendDemoTurn("caller", "You", reply);
+  const normalized = reply.toLocaleLowerCase("en-US");
+  const isHoursQuestion = /(open|working|hours|what time|schedule|close|closing)/i.test(normalized);
+  const isPaymentQuestion = /(pay|payment|card|cash)/i.test(normalized);
+  const isDeliveryQuestion = /(deliver|delivery|delivery area|how long.*deliver|delivery cost)/i.test(normalized);
   if (isHoursQuestion || isPaymentQuestion || isDeliveryQuestion) {
     let answer = isHoursQuestion
-      ? "Да, сегодня мы принимаем заказы до одиннадцати вечера."
+      ? "Yes, today we take orders until eleven in the evening."
       : isPaymentQuestion
-        ? "Способ оплаты менеджер подскажет, когда подтвердит заказ."
-        : "Да, доставляем по городу. Назовите адрес, пожалуйста, менеджер проверит зону доставки.";
-    answer += state.demoStep === 1 ? " А по заказу у меня так: " + state.demoOrder + ". Всё правильно?" : " Что будем заказывать?";
+        ? "The manager will tell you the payment method when he confirms the order."
+        : "Yes, we deliver across the city. Please tell me the address, and the manager will check the delivery area.";
+    answer += state.demoStep === 1 ? " And for the order I have this: " + state.demoOrder + ". Is that right?" : " What would you like to order?";
     speakDemo(answer);
     return;
   }
   if (state.demoStep === 0) {
     state.demoOrder = reply;
     state.demoStep = 1;
-    speakDemo("Хорошо, записала: " + reply + ". Всё так? Если я ошиблась, поправьте меня.");
+    speakDemo("OK, I wrote down: " + reply + ". Is that right? If I made a mistake, please correct me.");
     return;
   }
-  if (/^(да|верно|правильно|ага|подтверждаю|всё верно|все верно)(?:[,.! ]|$)/i.test(normalized)) {
+  if (/^(yes|correct|right|ok|confirm|that is right|that's right)(?:[,.! ]|$)/i.test(normalized)) {
     state.demoCompleted = true;
-    document.querySelector("#simulator-order-detail").textContent = state.demoOrder + " · нужна проверка менеджера";
-    speakDemo("Хорошо, спасибо! Записала заказ и передам его менеджеру. Он проверит детали и свяжется с вами для подтверждения.");
+    document.querySelector("#simulator-order-detail").textContent = state.demoOrder + " · needs a manager check";
+    speakDemo("OK, thank you! I wrote down the order and will send it to the manager. He will check the details and contact you to confirm.");
     return;
   }
-  if (/^(нет|неверно|неправильно|исправление)(?:[,.! ]|$)/i.test(normalized)) {
-    const correction = reply.replace(/^(нет|неверно|неправильно|исправление)[,.! ]*/i, "").trim();
+  if (/^(no|wrong|incorrect|correction)(?:[,.! ]|$)/i.test(normalized)) {
+    const correction = reply.replace(/^(no|wrong|incorrect|correction)[,.! ]*/i, "").trim();
     if (correction) {
       state.demoOrder = correction;
-      speakDemo("Поняла, исправила: " + correction + ". Теперь всё правильно?");
+      speakDemo("I see, I fixed it: " + correction + ". Is everything right now?");
     } else {
       state.demoOrder = "";
       state.demoStep = 0;
-      speakDemo("Хорошо, исправим. Продиктуйте заказ и адрес ещё раз.");
+      speakDemo("OK, let us fix it. Please tell me the order and the address again.");
     }
     return;
   }
   state.demoOrder += ". " + reply;
-  speakDemo("Добавила это к заказу. Всё верно?");
+  speakDemo("I added this to the order. Is that right?");
 }
 
 function submitDemoReply(event) {
@@ -637,12 +637,12 @@ function handoffCall(id) {
   const call = getCall(id);
   if (!call || call.handoff) return;
   call.handoff = true;
-  call.status = "Передан менеджеру";
+  call.status = "Sent to manager";
   call.statusType = "handed";
   call.filter = "handed";
   state.selectedCallId = id;
   renderCalls();
-  showToast("Заявка отмечена как переданная менеджеру. Это изменение действует только в демо.");
+  showToast("The order is marked as sent to the manager. This change works only in the demo.");
 }
 
 function handoffSimulatedLead() {
@@ -651,9 +651,9 @@ function handoffSimulatedLead() {
   document.querySelector("#simulator-start-actions").hidden = false;
   document.querySelector("#simulator-reply-form").hidden = true;
   document.querySelector("#end-demo").hidden = true;
-  setDemoStatus("Передано в демо", "done");
-  setDemoVoiceNote("Демо-заявка передана только внутри этой страницы.");
-  showToast("Заявка передана менеджеру в демонстрационном сценарии.");
+  setDemoStatus("Sent in the demo", "done");
+  setDemoVoiceNote("The demo order was sent only inside this page.");
+  showToast("The order was sent to the manager in the demo script.");
 }
 
 function endDemo() {
@@ -663,8 +663,8 @@ function endDemo() {
   document.querySelector("#end-demo").hidden = true;
   document.querySelector("#send-sim-lead").hidden = true;
   document.querySelector("#simulator-reply").disabled = false;
-  setDemoStatus("Звонок завершён", "done");
-  setDemoVoiceNote("Можно запустить новый голосовой или текстовый сценарий.");
+  setDemoStatus("Call ended", "done");
+  setDemoVoiceNote("You can start a new voice or text script.");
 }
 
 function closeMobileMenu() {
@@ -689,10 +689,10 @@ function toggleMobileMenu() {
 function copySummary(id) {
   const call = getCall(id);
   if (!call) return;
-  const text = call.reason + ". " + call.order + ". Статус: " + call.status + ".";
+  const text = call.reason + ". " + call.order + ". Status: " + call.status + ".";
   if (navigator.clipboard && window.isSecureContext) {
     navigator.clipboard.writeText(text).then(
-      () => showToast("Краткая заявка скопирована."),
+      () => showToast("Short order copied."),
       () => showToast(text)
     );
   } else {
@@ -732,7 +732,7 @@ document.addEventListener("click", (event) => {
   if (switchButton) {
     const active = switchButton.getAttribute("aria-checked") === "true";
     switchButton.setAttribute("aria-checked", String(!active));
-    showToast("Демо-настройка обновлена. Реальная телефония не подключена.");
+    showToast("Demo setting updated. Real phone service is not connected.");
     return;
   }
   const action = event.target.closest("[data-action]");
@@ -771,13 +771,13 @@ document.addEventListener("click", (event) => {
     case "toggle-line":
       state.lineEnabled = !state.lineEnabled;
       renderLineState();
-      showToast(state.lineEnabled ? "Демо-режим включён. Звонки не переадресуются." : "Демо-режим выключен.");
+      showToast(state.lineEnabled ? "Demo mode is on. Calls are not forwarded." : "Demo mode is off.");
       break;
     case "save-settings":
-      showToast("Выбор сохранён только в текущем демо.");
+      showToast("Your choice is saved only in this demo.");
       break;
     case "profile":
-      showToast("Профиль владельца показан для демонстрации.");
+      showToast("The owner profile is shown for the demo.");
       break;
   }
 });

@@ -6,27 +6,27 @@ product
 
 ## Users
 
-Гипотеза первого сегмента: владелец или администратор небольшой доставки еды. Он смотрит на входящие обращения между операционными задачами или после закрытия смены и хочет понять, сколько заказов могло потеряться.
+First-segment guess: the owner or manager of a small food delivery service. He looks at incoming calls between daily tasks or after the shift ends, and wants to know how many orders may have been lost.
 
 ## Product Purpose
 
-«На линии» отвечает на входящий звонок, когда сотрудники заняты или уже ушли, собирает детали заказа и передаёт их менеджеру. Ценность сначала проверяется на одной телефонной линии: бизнес сравнивает пропуски за неделю с обращениями, которые оператор смог принять.
+"On the Line" answers an incoming call when staff are busy or have already left, collects the order details, and sends them to the manager. The value is first tested on one phone line: the business compares the missed calls in a week with the calls the operator was able to take.
 
 ## Brand Personality
 
-Спокойный, быстрый, понятный. Говорит коротко и по делу, не обещает безошибочность и явно показывает, когда нужен человек.
+Calm, fast, clear. It speaks in short, simple words, does not promise that it never makes mistakes, and clearly shows when a person is needed.
 
 ## Anti-references
 
-Обезличенный «AI-помощник для всего», дашборд с неясными процентами экономии, технические формулировки вместо понятных действий, скрытая передача звонка и выдача демонстрационных данных за фактические.
+A faceless "AI helper for everything", a dashboard with unclear saving percentages, technical words instead of clear actions, a hidden call handoff, and demo data shown as real facts.
 
 ## Design Principles
 
-- Сначала показать пропущенные звонки и исход для клиента.
-- Показывать, что сказал оператор, что он записал и кому передал заявку.
-- Давать менеджеру простой способ проверить и забрать обращение.
-- Отделять примерные данные демо от данных живой линии.
+- First show the missed calls and the result for the customer.
+- Show what the operator said, what it wrote down, and who got the order.
+- Give the manager a simple way to check and take the order.
+- Keep demo sample data apart from live line data.
 
 ## Accessibility & Inclusion
 
-Основные задачи доступны с клавиатуры и не зависят только от цвета, звука или движения. Элементы управления имеют понятные названия и видимый фокус. Для звонков всегда доступен текстовый сценарий.
+The main tasks work with a keyboard and do not depend only on colour, sound, or motion. Controls have clear names and a visible focus. A text script is always available for calls.

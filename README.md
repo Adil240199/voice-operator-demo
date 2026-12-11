@@ -1,26 +1,28 @@
-# На линии
+# On the Line
 
-Интерактивное демо голосового AI-оператора для небольшой доставки еды.
+An interactive demo of a voice AI operator for a small food delivery service.
 
-## Запуск
+## Run it
 
-Откройте папку проекта в VS Code, выберите **Terminal → New Terminal** и запустите команду из корня проекта:
+Open the project folder in VS Code, choose **Terminal → New Terminal** and run this command from the project root:
 
 ```powershell
 py -m http.server 4173
 ```
 
-Если команда `py` не найдена, используйте `python -m http.server 4173`. Затем откройте [http://localhost:4173](http://localhost:4173). Остановить сервер можно сочетанием **Ctrl+C** в терминале.
+If the `py` command is not found, use `python -m http.server 4173`. Then open [http://localhost:4173](http://localhost:4173). Stop the server with **Ctrl+C** in the terminal.
 
-Сборка и установка зависимостей не нужны. Для голосового ввода разрешите браузеру доступ к микрофону.
+No build step or extra installs are needed. For voice input, let the browser use the microphone.
 
-## Демо
+## Demo
 
-- Посмотреть сводку звонков, журнал, типовые ответы и настройки линии.
-- Попробовать сценарный голосовой или текстовый диалог, подтвердить заказ и передать его менеджеру в демо.
+- Look at the call summary, the log, the standard answers, and the line settings.
+- Try the scripted voice or text chat, confirm an order, and send it to the manager in the demo.
 
-Все данные вымышлены. Ответы фиксированные, реальный AI и телефонный номер не подключены. Озвучивание и распознавание зависят от браузера; браузер может обрабатывать речь через свои сервисы. Не вводите личные данные.
+All data is made up. The answers are fixed; no real AI and no real phone number are connected. Voice output and speech recognition depend on the browser; the browser may process speech through its own services. Do not enter personal data.
 
-## Документы
+Brand icon: the "A" mark from the brand image, with a transparent background — `favicon.ico`, `favicon.png`, `favicon-32x32.png`, `favicon-16x16.png`, `apple-touch-icon.png`. It shows in the browser tab.
 
-Идея и гипотезы: docs/IDEA.md. Решения и смета пилота: docs/PLAN.md. Публикация демо: docs/owner-todo.
+## Documents
+
+Idea and guesses: docs/IDEA.md. Decisions and pilot budget: docs/PLAN.md. Publishing the demo: docs/owner-todo.
