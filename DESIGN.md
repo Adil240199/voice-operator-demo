@@ -15,9 +15,11 @@ Hero palette:
 - Navy (dark surfaces, ink): #193153
 
 Base tokens:
-- Page: pale pink tint of #F9D4E0; Surface: near-white with a pink tint
+- Page: light blue #dce8f6; Surface: near-white with a blue tint
 - Main text: #193153; Muted text: a soft teal-navy grey
-- Border: a light pink-grey
+- Border: a light blue-grey
+
+The base is blue. Pink (#EB96FF) is only the hero accent — the main action, the missed-call bars, and small highlights — never the page base or a large surface.
 - Main action: pink gradient `--grad-pink` with navy text (never light text on pink)
 - Success: #0B5777; Warning: a deep pink
 
