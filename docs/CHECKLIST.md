@@ -1,24 +1,24 @@
-# «На линии» — проверка демо
+# "On the Line" — demo check
 
-## Сценарий
-- [ ] Сводка объясняет, сколько звонков не дождались ответа за неделю.
-  - Доказательство:
-- [ ] Демонстрационные данные видимо отличаются от реальных.
-  - Доказательство:
-- [ ] Можно открыть запись, проверить собранный заказ и передать его менеджеру.
-  - Шаги / доказательство:
-- [ ] Тестовый сценарий и переключатель линии работают без реального звонка.
-  - Шаги / доказательство:
+## Script
+- [ ] The summary explains how many calls got no answer in a week.
+  - Proof:
+- [ ] Demo data is clearly different from real data.
+  - Proof:
+- [ ] You can open a call, check the collected order, and send it to the manager.
+  - Steps / proof:
+- [ ] The test script and the line switch work without a real call.
+  - Steps / proof:
 
-## Интерфейс
-- [ ] Навигация, фильтры, раскрывающиеся ответы и действия работают мышью и клавиатурой.
-  - Проверка / доказательство:
-- [ ] Основной сценарий читаем на узком экране; фокус виден, статусы подписаны текстом.
-  - Проверка / доказательство:
-- [ ] Прототип сообщает, что телефон, AI и хранение на сервере не подключены.
-  - Проверка / доказательство:
+## Interface
+- [ ] Menu, filters, open answers, and actions work with a mouse and a keyboard.
+  - Check / proof:
+- [ ] The main path is easy to read on a narrow screen; focus is visible, and statuses have text labels.
+  - Check / proof:
+- [ ] The prototype says the phone, AI, and server storage are not connected.
+  - Check / proof:
 
-## Границы
-- [ ] Реальные звонки, распознавание речи, обработка заказов и правовые условия не считаются проверенными этим демо.
-  - Перед пилотом: план и owner-todo.
-- [ ] Производственный релиз не выполнялся.
+## Limits
+- [ ] Real calls, speech recognition, order work, and the law are not proven by this demo.
+  - Before the pilot: plan and owner-todo.
+- [ ] No production release was done.

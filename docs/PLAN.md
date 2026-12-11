@@ -1,26 +1,26 @@
-# «На линии» — решения и проверка
+# "On the Line" — decisions and checks
 
-Владелец: не назначен · Старт: 2026-12-05
+Owner: not assigned · Start: 2026-12-05
 
-## Решения
+## Decisions
 
-- Стек демо: HTML/CSS/JavaScript без зависимостей и backend; голос использует встроенные API браузера. Ограничения для посетителя записаны в README.md.
-- Поиск 2026-12-05: [QuickVoice](https://github.com/allgpt-co/QuickVoice) и [VoiceDesk](https://github.com/opentoolsorg/voicedesk) подходят как архитектурные ориентиры, но избыточны для статического прототипа. Код не копируем.
-- Для первой живой пробы оставить существующий номер и подключать управляемого агента только при занятости, неответе или после закрытия; предусмотреть перевод человеку.
+- Demo stack: HTML/CSS/JavaScript with no tools and no backend; voice uses the built-in browser APIs. Limits for visitors are in README.md.
+- Search 2026-12-05: [QuickVoice](https://github.com/allgpt-co/QuickVoice) and [VoiceDesk](https://github.com/opentoolsorg/voicedesk) work as design guides, but are too big for a static prototype. We do not copy their code.
+- For the first live test, keep the current number and connect a managed agent only when busy, with no answer, or after closing; plan a handoff to a person.
 
-## Бесплатная публикация демо (2026-12-06)
+## Free demo publishing (2026-12-06)
 
-- Рекомендация: Render Static Site Free. Подходит для HTML/CSS/JS, выдаёт HTTPS-адрес, обновляется после push и не засыпает. Не выбирать Render Web Service и не ставить UptimeRobot; смотреть лимиты трафика и сборок. [Render: static sites](https://render.com/docs/static-sites), [free plan](https://render.com/docs/free), [spin-down](https://render.com/tutorials/web-service-vs-static-site/static-sites).
-- Vercel Hobby ограничен личным некоммерческим использованием; GitHub Pages не разрешён для бесплатного хостинга сайта, который ведёт коммерческую деятельность или предоставляет SaaS. Для демо потенциальным покупателям их бесплатные планы не рекомендую. [Vercel: fair use](https://vercel.com/docs/limits/fair-use-guidelines), [GitHub Pages: limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
-- Точные настройки Render и шаги публикации находятся в `docs/owner-todo`. Публиковать только собранные HTML/CSS/JS-файлы, а не проектные документы.
+- Advice: Render Static Site Free. It fits HTML/CSS/JS, gives an HTTPS address, updates after a push, and does not sleep. Do not choose Render Web Service and do not add UptimeRobot; watch the traffic and build limits. [Render: static sites](https://render.com/docs/static-sites), [free plan](https://render.com/docs/free), [spin-down](https://render.com/tutorials/web-service-vs-static-site/static-sites).
+- Vercel Hobby is limited to personal non-business use; GitHub Pages does not allow free hosting for a site that runs a business or offers SaaS. For a demo to possible buyers, I do not advise their free plans. [Vercel: fair use](https://vercel.com/docs/limits/fair-use-guidelines), [GitHub Pages: limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+- The exact Render settings and publish steps are in `docs/owner-todo`. Publish only the built HTML/CSS/JS files, not the project documents.
 
-## Бюджет живого пилота
+## Live pilot budget
 
-- Ограничение для первой пробы: одна линия, 14 дней, до 200 минут AI-разговора; резерв около $30 на голосовой сервис, телефонию считать отдельно.
-- Пример Vapi с Deepgram, OpenAI и ElevenLabs: $16–26 за 200 минут до тарифа действующего оператора. Пример Retell при $0.15/мин: около $30 за 200 минут. [Vapi pricing](https://vapi.ai/pricing), [Vapi cost guide](https://docs.vapi.ai/assistants/model-intelligence/understanding-cost), [Retell pricing](https://www.retellai.com/pricing).
-- Чешский Twilio Toll-Free обошёлся бы в $98.46 за 200 входящих минут с учётом $35/мес. и $0.3173/мин; это не минимальный маршрут. [Twilio Czech voice pricing](https://www.twilio.com/en-us/voice/pricing/cz).
-- На пробе измерять задержку первой реплики, сбросы до ответа, завершение разговора, точность заказа по проверке менеджера и стоимость пригодной заявки.
+- Limit for the first test: one line, 14 days, up to 200 minutes of AI talk; keep about $30 for the voice service, count phone costs apart.
+- Example Vapi with Deepgram, OpenAI, and ElevenLabs: $16–26 for 200 minutes before the phone operator's price. Example Retell at $0.15/min: about $30 for 200 minutes. [Vapi pricing](https://vapi.ai/pricing), [Vapi cost guide](https://docs.vapi.ai/assistants/model-intelligence/understanding-cost), [Retell pricing](https://www.retellai.com/pricing).
+- A Czech Twilio Toll-Free number would cost $98.46 for 200 incoming minutes, with $35/month and $0.3173/min; this is not the cheapest route. [Twilio Czech voice pricing](https://www.twilio.com/en-us/voice/pricing/cz).
+- In the test, measure the delay before the first line, calls that end before an answer, finished calls, order accuracy checked by the manager, and the cost of a usable order.
 
-## Статус и следующий шаг
+## Status and next step
 
-- Публичная публикация и живой телефонный пилот ждут действий владельца из `docs/owner-todo`.
+- Public publishing and a live phone pilot wait for the owner actions in `docs/owner-todo`.

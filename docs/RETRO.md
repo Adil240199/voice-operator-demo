@@ -1,19 +1,19 @@
-# voice-operator-demo — результаты и решение
+# voice-operator-demo — results and decision
 
-- Дата/версия релиза:
-- Главный сценарий проверен в продакшене (доказательство):
-- Кто пользуется и какую пользу получил:
-- Неисправленные риски / ошибки и план:
+- Release date/version:
+- Main path checked in production (proof):
+- Who uses it and what good they got:
+- Open risks / bugs and the plan:
 
-## Испытательный период
-- Даты и лимит эксперимента:
-- Метрики и пороги, зафиксированные до запуска:
-- Фактические результаты и источник данных:
-- Решение: развивать / одна ограниченная итерация / pet-проект:
-- Почему это решение следует из данных:
-- Поддержка, хранение данных и архивирование, если эксперимент остановлен:
+## Test period
+- Test dates and limit:
+- Metrics and limits set before launch:
+- Real results and data source:
+- Decision: grow / one small iteration / pet project:
+- Why this decision follows from the data:
+- Support, data storage, and archiving, if the test stops:
 
-## Выводы
-- Что сработало:
-- Что задержало или удорожило выпуск:
-- Какие уроки повторяемы и заслуживают изменения шаблона:
+## Lessons
+- What worked:
+- What slowed the release or made it cost more:
+- Which lessons repeat and should change the template:

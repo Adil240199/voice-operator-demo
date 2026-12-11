@@ -1,14 +1,14 @@
-# Повторяемые навыки
+# Repeatable skills
 
-Навыки хранят воспроизводимые инструкции, чтобы не загружать агента одинаковым контекстом каждый раз. Создавай проектные навыки в `.cursor/skills/<имя>/SKILL.md`; общие правила разработки остаются в `AGENTS.md`.
+Skills hold steps you can repeat, so the agent does not need the same context each time. Make project skills in `.cursor/skills/<name>/SKILL.md`; the general development rules stay in `AGENTS.md`.
 
-## Когда создавать
+## When to make one
 
-Если процесс пригодится в нескольких проектах или уже повторился, оформи его до следующего повторения. Укажи конкретные триггеры, шаги, источники истины и формат результата. Перед созданием проверь, нет ли подходящего навыка; расширяй его, если это не сделает его расплывчатым.
+If a process helps in several projects or has already repeated, write it down before the next repeat. Give clear start rules, steps, sources of truth, and the result format. Before you make one, check if a fitting skill already exists; grow it if that will not make it vague.
 
-Не превращай разовую задачу, постоянно меняющуюся справку или очевидное правило в навык. Навык должен экономить время или уменьшать ошибки; если этого не происходит — упрости или удали.
+Do not turn a one-off task, a fast-changing note, or a clear rule into a skill. A skill must save time or cut mistakes; if it does not, make it simpler or remove it.
 
-## Реестр
+## List
 
-- [`product-cycle`](../.cursor/skills/product-cycle/SKILL.md) — пройти этапы проверки идеи, MVP, выпуска и решения по итогам испытания.
-- [`solution-scout`](../.cursor/skills/solution-scout/SKILL.md) — поиск переиспользуемого продукта, репозитория, библиотеки или сервиса на этапе идеи, архитектуры и перед крупной функцией.
+- [`product-cycle`](../.cursor/skills/product-cycle/SKILL.md) — go through the steps to check an idea, build an MVP, ship it, and decide after the test.
+- [`solution-scout`](../.cursor/skills/solution-scout/SKILL.md) — find a reusable product, repo, library, or service at the idea, design, or pre-feature step.

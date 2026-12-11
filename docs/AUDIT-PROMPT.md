@@ -1,14 +1,14 @@
-# Независимая проверка
+# Independent check
 
-Проверь `IDEA.md`, `PLAN.md`, `CHECKLIST.md` и предоставленный код/данные. Не исправляй файлы и не придумывай доказательства.
+Check `IDEA.md`, `PLAN.md`, `CHECKLIST.md`, and the given code/data. Do not fix files and do not invent proof.
 
-Для каждого пункта чеклиста укажи статус: OK / FAIL / НЕ ПРОВЕРЕНО / НЕ ПРИМЕНИМО, доказательство и короткий следующий шаг для FAIL. Разделяй факты и предположения; статический просмотр кода не подтверждает работу в продакшене или реальный спрос.
+For each checklist item, give a status: OK / FAIL / NOT CHECKED / NOT RELEVANT, proof, and a short next step for FAIL. Keep facts apart from guesses; a static code read does not prove that production work or real demand exists.
 
-Проверь отдельно:
-- подтверждение проблемы, альтернативы, целевой платёж и источник пользователей;
-- соответствие объёма MVP сроку и проверку самых рискованных предположений;
-- повторное использование существующего решения: источник, лицензия, поддержка и ограничения;
-- безопасность, данные, рабочий сценарий, наблюдаемость и откат выпуска;
-- заранее установленные метрики, лимит и срок испытательного периода.
+Check on its own:
+- proof of the problem, alternatives, the target payment, and the source of users;
+- if the MVP scope fits the time, and if the riskiest guesses are tested;
+- reuse of a current solution: source, licence, support, and limits;
+- safety, data, the work path, monitoring, and release rollback;
+- the set metrics, limit, and test period dates.
 
-Не запускай разрушительные команды, не раскрывай секреты и не предлагай новые требования как будто они уже были согласованы. Дополнительные риски перечисли отдельно. В конце дай решение: ГОТОВ / НЕ ГОТОВ / НЕДОСТАТОЧНО ДАННЫХ, счёт статусов, блокирующие причины и до трёх важнейших рисков. Если без владельца нельзя снять блокер, сформулируй конкретный запрос для `docs/owner-todo`.
+Do not run commands that break things, do not share secrets, and do not show new needs as if they were already agreed. List extra risks on their own. At the end, give a decision: READY / NOT READY / NOT ENOUGH DATA, a count of statuses, blocking reasons, and up to three biggest risks. If a blocker needs the owner, write a clear request for `docs/owner-todo`.

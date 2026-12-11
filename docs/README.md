@@ -1,62 +1,62 @@
-# От идеи до продукта
+# From idea to product
 
-Компактный процесс для небольшого IT-продукта. Цель — проверить спрос и выпустить безопасный MVP примерно за месяц, затем решить по данным, стоит ли вкладываться дальше.
+A compact process for a small IT product. Goal — check demand and ship a safe MVP in about a month, then decide from data if it is worth more work.
 
-## 1. Проверь идею до разработки
+## 1. Check the idea before you build
 
-Заполни `IDEA.md`: кто пользователь, какая острая задача, как он решает её сейчас, кто платит и почему решение лучше альтернатив. Поговори с представителями целевой аудитории и изучи прямые/косвенные аналоги, цены, отзывы и способы привлечения клиентов. Ищи подтверждение поведения и готовности платить, а не только одобрение идеи.
+Fill in `IDEA.md`: who the user is, what the sharp task is, how he solves it now, who pays, and why the solution is better than the alternatives. Talk to people in the target group and study direct/indirect rivals, prices, reviews, and ways to reach customers. Look for proof of behaviour and will to pay, not only praise for the idea.
 
-Поищи готовые продукты, библиотеки и открытый код до проектирования своего решения. Для повторного использования проверь соответствие задачи, лицензию, активность поддержки, безопасность, стоимость адаптации и ограничения. В `PLAN.md` запиши выбранное решение и ссылку на источник. Не копируй код с несовместимой или неизвестной лицензией.
+Look for ready products, libraries, and open code before you design your own solution. For reuse, check the fit, the licence, support activity, safety, the cost to adapt, and the limits. In `PLAN.md`, write the chosen solution and a link to the source. Do not copy code with a licence that does not fit or is unknown.
 
-Повторяй этот поиск в трёх точках: при изучении рынка, перед выбором стека/архитектуры и перед реализацией новой крупной функции. В уже работающем продукте пересматривай подход при квартальном планировании или существенном изменении риска. Не устраивай еженедельный полный мониторинг репозиториев: проверяй только то, что может заменить или ускорить конкретную запланированную работу. Запускай навык `solution-scout` и фиксируй в `PLAN.md` дату, запросы, полезные кандидаты/ссылки и решение: использовать, адаптировать, взять за образец или не использовать.
+Repeat this search at three points: when you study the market, before you choose the stack/design, and before you build a big new feature. In a working product, review the approach at quarterly planning or when a risk changes a lot. Do not run a full weekly check of repos: check only what can replace or speed up a clear planned task. Run the `solution-scout` skill and write in `PLAN.md` the date, search words, useful candidates/links, and the decision: use, adapt, use as a model, or do not use.
 
-Зафиксируй одно измеримое условие спроса и одну причину остановить идею. Если пока нет доступа к пользователям или критичной зависимости, сначала снизь этот риск. Не начинай полный продукт только потому, что реализация кажется интересной.
+Set one measurable demand test and one reason to stop the idea. If you have no access to users or a key tool yet, first lower that risk. Do not start a full product only because the build looks fun.
 
-## 2. Определи минимальный продукт
+## 2. Define the smallest product
 
-MVP обслуживает один сегмент, одну главную задачу и один основной путь к результату. Запиши, кто платит, за что и какой первый канал продаж/дистрибуции проверишь. Выбери метрику ценности и порог успеха до запуска; он зависит от модели продукта, не бери чужую цифру без обоснования.
+The MVP serves one group, one main task, and one main path to the result. Write who pays, for what, and which first sales channel you will test. Choose the value metric and the success limit before launch; it depends on the product model, so do not take someone else's number without a reason.
 
-В первые три дня проверь наиболее опасные предположения: спрос, доступность данных/интеграций, технический риск и требования к запуску. Если риск не снимается в срок, сузь объём, выбери более простое решение или останови работу.
+In the first three days, test the most dangerous guesses: demand, data/integration access, tech risk, and launch needs. If a risk does not go away in time, cut the scope, choose a simpler solution, or stop the work.
 
-## 3. Выпусти за четыре недели
+## 3. Ship in four weeks
 
-| Срок | Результат |
+| When | Result |
 |---|---|
-| Дни 1–3 | Интервью/наблюдения, анализ альтернатив и цен, проверка рисков. Решение: делать, сузить или остановить. |
-| Неделя 1 | Зафиксированы MVP, метрики, цены/модель оплаты и план. Подготовлен тестовый деплой основного пути. |
-| Неделя 2 | Работает сквозной сценарий. Его проверяют реальные целевые пользователи. |
-| Неделя 3 | Закончены только обязательные функции, исправлены ошибки главного пути. Заморозка новых функций. |
-| Неделя 4 | Проверки готовности, выпуск в продакшен, проверка сценария и наблюдаемости. |
+| Days 1–3 | Interviews/notes, a study of alternatives and prices, risk checks. Decision: build, cut, or stop. |
+| Week 1 | MVP, metrics, price/payment model, and plan are set. A test deploy of the main path is ready. |
+| Week 2 | The full path works. Real target users test it. |
+| Week 3 | Only must-have features are done, and main-path bugs are fixed. No new features. |
+| Week 4 | Ready checks, release to production, a check of the path and of monitoring. |
 
-Месяц — ограничение объёма, не гарантия для любой идеи. Сертификация, длинный цикл закупки, сложные интеграции и высокие требования к надёжности могут требовать отдельного этапа. Не маскируй их упрощённым чеклистом.
+A month is a limit on scope, not a promise for any idea. Certification, a long buy cycle, hard integrations, and high trust needs may need a separate step. Do not hide them behind a simple checklist.
 
-## 4. Испытай продукт на рынке
+## 4. Test the product in the market
 
-Перед запуском зафиксируй в `PLAN.md` длительность и дату ревью испытательного периода (обычно 30–90 дней с учётом цикла покупки), лимит времени/денег, целевых пользователей, метрику, порог успеха и источник данных. Проверяй использование и удержание, конверсию/оплату, стоимость привлечения и обслуживания — выбирай только метрики, соответствующие модели продукта.
+Before launch, write in `PLAN.md` the test length and review date (usually 30–90 days, with the buy cycle in mind), the time/money limit, the target users, the metric, the success limit, and the data source. Check use and return, sales/payment, and the cost to reach and serve users — choose only metrics that fit the product model.
 
-В конце периода выбери одно:
-- **Развивать** — есть заранее заданный сигнал спроса и приемлемая экономика.
-- **Одна ограниченная итерация** — сигнал неоднозначен, но есть конкретная проверяемая причина и новый срок/порог.
-- **Перевести в pet-проекты** — порог не достигнут, канал или экономика не подтверждены, либо стоимость следующего шага выше ценности. Останови новые функции, зафиксируй обслуживание/архивацию и уроки.
+At the end of the period, choose one:
+- **Grow** — there is a set demand sign and the money works.
+- **One small iteration** — the sign is unclear, but there is a clear testable reason and a new date/limit.
+- **Move to pet projects** — the limit is not met, the channel or the money is not proven, or the next step costs more than its value. Stop new features, write down support/archiving and lessons.
 
-Не продлевай эксперимент автоматически и не меняй критерий успеха задним числом.
+Do not extend the test on its own and do not change the success test after the fact.
 
-## Как пользоваться файлами
+## How to use the files
 
-1. `IDEA.md` — пользователь, рынок, проблема и проверяемые гипотезы.
-2. `PLAN.md` — решения, переиспользуемые решения, месячные этапы, коммерческая модель и испытание.
-3. `CHECKLIST.md` — применимые критерии готовности; доказательства обязательны.
-4. `BACKLOG.md` — всё, что не входит в обещанный MVP.
-5. `AUDIT-PROMPT.md` — независимый обзор перед запуском и решением по итогам испытания.
-6. `RETRO.md` — результаты релиза и выводы.
-7. `skills.md` — правила повторного использования навыков.
+1. `IDEA.md` — user, market, problem, and testable guesses.
+2. `PLAN.md` — decisions, reused solutions, monthly steps, business model, and the test.
+3. `CHECKLIST.md` — ready tests that fit; proof is a must.
+4. `BACKLOG.md` — everything that is not in the promised MVP.
+5. `AUDIT-PROMPT.md` — an independent check before launch and before the test decision.
+6. `RETRO.md` — release results and lessons.
+7. `skills.md` — rules for reusing skills.
 
-Общие правила написания кода находятся в корневом `AGENTS.md`. Вопросы, которые агент не может решить без владельца, фиксируются в `owner-todo`. Документы держи короткими: заполняй поля, относящиеся к конкретной идее, и удаляй неприменимые разделы с причиной.
+The general code rules are in the root `AGENTS.md`. Questions the agent cannot solve without the owner go in `owner-todo`. Keep documents short: fill in the parts that fit this idea, and remove parts that do not fit, with a reason.
 
-## Навыки вместо повторных инструкций
+## Skills instead of repeated instructions
 
-При старте идеи или переходе к следующему этапу запускай навык `product-cycle`.
+At the start of an idea or a move to the next launch step, run the `product-cycle` skill.
 
-Если одинаковый рабочий процесс нужен в нескольких проектах или уже повторился, оформи его как проектный навык в `.cursor/skills/<имя>/SKILL.md` до следующего повторения. Навык должен иметь ясные условия запуска, короткие шаги и ожидаемый результат; общие правила остаются в `AGENTS.md`. Веди короткий список навыков и случаев применения в `docs/skills.md`. Не создавай навык для одноразовой задачи и не размножай похожие навыки.
+If the same work process is needed in several projects or has already repeated, make it a project skill in `.cursor/skills/<name>/SKILL.md` before the next repeat. A skill must have clear start rules, short steps, and an expected result; the general rules stay in `AGENTS.md`. Keep a short list of skills and use cases in `docs/skills.md`. Do not make a skill for a one-off task and do not copy similar skills.
 
-По умолчанию работай одним агентом с подходящими навыками. Подключай дополнительных агентов только если работу реально можно вести параллельно или нужна независимая экспертиза; навыки сохраняют процесс, агенты помогают выполнить отдельную работу.
+By default, work with one agent and the right skills. Add more agents only if the work can really run in parallel or needs independent expert eyes; skills keep the process, agents help do separate work.
